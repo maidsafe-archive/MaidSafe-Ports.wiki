@@ -42,6 +42,7 @@ MaidSafe-Ports Project -
 Create a new build folder for Android builds and run CMake with the following arguments.
 
     -DMAIDSAFE_BINARY_DIR=<path to the Android build folder for MaidSafe Super Project>
+    -DSWIG_BINARY_DIR=<path to SWIG binary dir>
     -DANDROID_SDK_ROOT=<path to android sdk root>
     -DANDROID_NDK_ROOT=<path to crystax ndk root. Not standalone toolchain root>
 
@@ -57,7 +58,7 @@ Build target `maidsafe_rudp`.
 
 MaidSafe-Ports Project -
 
-Run CMake with the following argument `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>`
+Run CMake with the arguments `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>` `-DSWIG_BINARY_DIR=<path to SWIG binary dir>`
 
 This should now expose the targets `csharp_port` and `csharp_sample`. `csharp_sample` will build a sample app(which uses MaidSafe libs) and also run it as part of it's build process.
 
@@ -84,7 +85,7 @@ MaidSafe Super Project -
 
 MaidSafe-Ports Project -
 
-Run CMake with the following argument `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>`
+Run CMake with the arguments `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>` `-DSWIG_BINARY_DIR=<path to SWIG binary dir>`
 
 This should now expose the targets `nodejs_port` and `nodejs_sample`. `nodejs_sample` will build a sample app(which uses MaidSafe libs) and also run it as part of it's build process.
 
@@ -104,6 +105,6 @@ Build target `maidsafe_rudp`.
 
 MaidSafe-Ports Project -
 
-Run CMake with the following argument `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>`
+Run CMake with the arguments `-DMAIDSAFE_BINARY_DIR=<path to the MaidSafe Super Project build folder>` `-DSWIG_BINARY_DIR=<path to SWIG binary dir>`
 
 This should now expose the targets `python_port` and `python_sample`. `python_sample` will build a sample(which uses MaidSafe libs) and also run it as part of it's build process.
